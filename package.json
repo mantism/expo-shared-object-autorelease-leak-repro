@@ -1,0 +1,23 @@
+{
+  "name": "expo-shared-object-autorelease-leak-repro",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "dependencies": {
+    "expo": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
+    "expo-status-bar": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
+    "expo-video": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
+    "react": "19.3.0",
+    "react-native": "0.89.0-rc.4"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "private": true
+}
